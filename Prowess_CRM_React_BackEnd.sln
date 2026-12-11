@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37930.15 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Prowess_CRM_React_BackEnd", "Prowess_CRM_React_BackEnd\Prowess_CRM_React_BackEnd.csproj", "{FBE78D0D-A953-4A3E-9759-03DBCC088B88}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FBE78D0D-A953-4A3E-9759-03DBCC088B88}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FBE78D0D-A953-4A3E-9759-03DBCC088B88}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FBE78D0D-A953-4A3E-9759-03DBCC088B88}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FBE78D0D-A953-4A3E-9759-03DBCC088B88}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0D462F95-7199-42F3-8C57-DBB85E1B9A61}
+	EndGlobalSection
+EndGlobal
