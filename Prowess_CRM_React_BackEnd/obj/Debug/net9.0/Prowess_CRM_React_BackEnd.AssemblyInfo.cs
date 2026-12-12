@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Prowess_CRM_React_BackEnd")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ca37a71468e9ed625c5ff3799926a5b9bc70d1a4")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5865f4343eadc513ebb981aa078c87f2d2607a8c")]
 [assembly: System.Reflection.AssemblyProductAttribute("Prowess_CRM_React_BackEnd")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Prowess_CRM_React_BackEnd")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

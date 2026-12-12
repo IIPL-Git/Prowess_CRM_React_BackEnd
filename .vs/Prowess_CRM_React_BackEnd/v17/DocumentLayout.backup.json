@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Pooja\\HarshalProwessCRM\\Prowess_CRM_React_BackEnd\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE78D0D-A953-4A3E-9759-03DBCC088B88}|Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd.csproj|d:\\pooja\\harshalprowesscrm\\prowess_crm_react_backend\\prowess_crm_react_backend\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE78D0D-A953-4A3E-9759-03DBCC088B88}|Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd.csproj|solutionrelative:prowess_crm_react_backend\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE78D0D-A953-4A3E-9759-03DBCC088B88}|Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd.csproj|d:\\pooja\\harshalprowesscrm\\prowess_crm_react_backend\\prowess_crm_react_backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE78D0D-A953-4A3E-9759-03DBCC088B88}|Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd.csproj|solutionrelative:prowess_crm_react_backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE78D0D-A953-4A3E-9759-03DBCC088B88}|Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd.csproj|d:\\pooja\\harshalprowesscrm\\prowess_crm_react_backend\\prowess_crm_react_backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FBE78D0D-A953-4A3E-9759-03DBCC088B88}|Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd.csproj|solutionrelative:prowess_crm_react_backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE78D0D-A953-4A3E-9759-03DBCC088B88}|Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd.csproj|d:\\pooja\\harshalprowesscrm\\prowess_crm_react_backend\\prowess_crm_react_backend\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FBE78D0D-A953-4A3E-9759-03DBCC088B88}|Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd.csproj|solutionrelative:prowess_crm_react_backend\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE78D0D-A953-4A3E-9759-03DBCC088B88}|Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd.csproj|d:\\pooja\\harshalprowesscrm\\prowess_crm_react_backend\\prowess_crm_react_backend\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE78D0D-A953-4A3E-9759-03DBCC088B88}|Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd.csproj|solutionrelative:prowess_crm_react_backend\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\Pooja\\HarshalProwessCRM\\Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Prowess_CRM_React_BackEnd\\appsettings.Development.json",
+              "ToolTip": "D:\\Pooja\\HarshalProwessCRM\\Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd\\appsettings.Development.json",
+              "RelativeToolTip": "Prowess_CRM_React_BackEnd\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-12T06:50:42.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Pooja\\HarshalProwessCRM\\Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd\\appsettings.json",
+              "RelativeDocumentMoniker": "Prowess_CRM_React_BackEnd\\appsettings.json",
+              "ToolTip": "D:\\Pooja\\HarshalProwessCRM\\Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd\\appsettings.json",
+              "RelativeToolTip": "Prowess_CRM_React_BackEnd\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-12T06:33:15.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "D:\\Pooja\\HarshalProwessCRM\\Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "Prowess_CRM_React_BackEnd\\Controllers\\LoginController.cs",
+              "ToolTip": "D:\\Pooja\\HarshalProwessCRM\\Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "Prowess_CRM_React_BackEnd\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T05:29:08.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Pooja\\HarshalProwessCRM\\Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd\\Program.cs",
+              "RelativeDocumentMoniker": "Prowess_CRM_React_BackEnd\\Program.cs",
+              "ToolTip": "D:\\Pooja\\HarshalProwessCRM\\Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd\\Program.cs",
+              "RelativeToolTip": "Prowess_CRM_React_BackEnd\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T05:23:35.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "D:\\Pooja\\HarshalProwessCRM\\Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Prowess_CRM_React_BackEnd\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "D:\\Pooja\\HarshalProwessCRM\\Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Prowess_CRM_React_BackEnd\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T05:23:27.847Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

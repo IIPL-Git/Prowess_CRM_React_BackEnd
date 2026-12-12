@@ -1,19 +1,42 @@
+using Microsoft.Data.SqlClient;
+
 var builder = WebApplication.CreateBuilder(args);
 
-// Add services to the container.
-
 builder.Services.AddControllers();
-// Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
-builder.Services.AddOpenApi();
+
+// Database: reads DefaultConnection from appsettings.json / appsettings.Development.json
+var connStr = builder.Configuration.GetConnectionString("connstr")
+    ?? throw new InvalidOperationException("DefaultConnection is missing in appsettings.");
+
+// A new SqlConnection per request. ASP.NET disposes it for you when the request ends.
+builder.Services.AddScoped(_ => new SqlConnection(connStr));
+
+// Swagger
+builder.Services.AddEndpointsApiExplorer();
+builder.Services.AddSwaggerGen();
+
+// CORS for the React app
+builder.Services.AddCors(options =>
+{
+    options.AddPolicy("AllowFrontend", policy =>
+    {
+        policy.WithOrigins("http://localhost:3000")
+              .AllowAnyHeader()
+              .AllowAnyMethod();
+    });
+});
 
 var app = builder.Build();
 
-// Configure the HTTP request pipeline.
-if (app.Environment.IsDevelopment())
+// Swagger
+if (app.Environment.IsDevelopment() || app.Environment.IsProduction())
 {
-    app.MapOpenApi();
+    app.UseSwagger();
+    app.UseSwaggerUI();
 }
 
+app.UseHttpsRedirection();
+app.UseCors("AllowFrontend");   // must be before UseAuthorization
 app.UseAuthorization();
 
 app.MapControllers();
