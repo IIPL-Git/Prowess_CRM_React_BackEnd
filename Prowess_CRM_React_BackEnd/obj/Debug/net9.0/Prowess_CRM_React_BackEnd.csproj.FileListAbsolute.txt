@@ -88,3 +88,5 @@ D:\Pooja\HarshalProwessCRM\Prowess_CRM_React_BackEnd\Prowess_CRM_React_BackEnd\b
 D:\Pooja\HarshalProwessCRM\Prowess_CRM_React_BackEnd\Prowess_CRM_React_BackEnd\bin\Debug\net9.0\runtimes\win-x86\native\msalruntime_x86.dll
 D:\Pooja\HarshalProwessCRM\Prowess_CRM_React_BackEnd\Prowess_CRM_React_BackEnd\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Diagnostics.EventLog.dll
 D:\Pooja\HarshalProwessCRM\Prowess_CRM_React_BackEnd\Prowess_CRM_React_BackEnd\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Security.Cryptography.Pkcs.dll
+D:\Pooja\HarshalProwessCRM\Prowess_CRM_React_BackEnd\Prowess_CRM_React_BackEnd\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\Pooja\HarshalProwessCRM\Prowess_CRM_React_BackEnd\Prowess_CRM_React_BackEnd\bin\Debug\net9.0\Microsoft.Bcl.Cryptography.dll
