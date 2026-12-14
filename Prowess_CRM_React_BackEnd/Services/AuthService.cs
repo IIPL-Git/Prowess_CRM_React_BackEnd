@@ -58,16 +58,17 @@ public class AuthService : IAuthService
         // 3. find the user by id or email and decrypt the stored password
         const string sql = @"
 SELECT TOP 1
-       u.id, u.tenant_id, u.full_name, u.employee_code, u.email, u.status,
+       u.user_id, u.tenant_id, u.full_name, u.employee_code, u.email, u.status,
        r.role_key,
        ISNULL(b.name, N'') AS branch_name,
        CONVERT(NVARCHAR(200), DecryptByPassPhrase(@passPhrase, u.password_hash)) AS decrypted_password
 FROM   crm.users u
 JOIN   crm.roles r ON r.id = u.role_id
 LEFT JOIN crm.branches b ON b.id = u.branch_id
-WHERE  u.id = @id OR u.email = @userName;";
+WHERE  u.tenant_id = @tenantId AND (u.user_id = @id OR u.email = @userName);";
 
         await using var cmd = new SqlCommand(sql, _con);
+        cmd.Parameters.Add("@tenantId", SqlDbType.Int).Value = tenantId;
         cmd.Parameters.Add("@passPhrase", SqlDbType.NVarChar, 50).Value = _passPhrase;
         cmd.Parameters.Add("@userName", SqlDbType.NVarChar, 254).Value = userName.Trim();
         cmd.Parameters.Add("@id", SqlDbType.Int).Value = int.TryParse(userName.Trim(), out var uid) ? uid : -1;
@@ -77,7 +78,7 @@ WHERE  u.id = @id OR u.email = @userName;";
 
         var user = new UserRecord
         {
-            Id = rd.GetInt32(rd.GetOrdinal("id")),
+            Id = rd.GetInt32(rd.GetOrdinal("user_id")),
             TenantId = rd.GetInt32(rd.GetOrdinal("tenant_id")),
             FullName = rd["full_name"] as string ?? "",
             EmpCode = rd["employee_code"] as string ?? "",

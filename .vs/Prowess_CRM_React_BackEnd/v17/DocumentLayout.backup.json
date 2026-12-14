@@ -3,12 +3,20 @@
   "WorkspaceRootPath": "D:\\Pooja\\HarshalProwessCRM\\Prowess_CRM_React_BackEnd\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{FBE78D0D-A953-4A3E-9759-03DBCC088B88}|Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd.csproj|d:\\pooja\\harshalprowesscrm\\prowess_crm_react_backend\\prowess_crm_react_backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FBE78D0D-A953-4A3E-9759-03DBCC088B88}|Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd.csproj|solutionrelative:prowess_crm_react_backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{FBE78D0D-A953-4A3E-9759-03DBCC088B88}|Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd.csproj|d:\\pooja\\harshalprowesscrm\\prowess_crm_react_backend\\prowess_crm_react_backend\\controllers\\userscontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE78D0D-A953-4A3E-9759-03DBCC088B88}|Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd.csproj|solutionrelative:prowess_crm_react_backend\\controllers\\userscontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE78D0D-A953-4A3E-9759-03DBCC088B88}|Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd.csproj|d:\\pooja\\harshalprowesscrm\\prowess_crm_react_backend\\prowess_crm_react_backend\\models\\usersmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE78D0D-A953-4A3E-9759-03DBCC088B88}|Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd.csproj|solutionrelative:prowess_crm_react_backend\\models\\usersmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{FBE78D0D-A953-4A3E-9759-03DBCC088B88}|Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd.csproj|d:\\pooja\\harshalprowesscrm\\prowess_crm_react_backend\\prowess_crm_react_backend\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FBE78D0D-A953-4A3E-9759-03DBCC088B88}|Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd.csproj|solutionrelative:prowess_crm_react_backend\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE78D0D-A953-4A3E-9759-03DBCC088B88}|Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd.csproj|d:\\pooja\\harshalprowesscrm\\prowess_crm_react_backend\\prowess_crm_react_backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE78D0D-A953-4A3E-9759-03DBCC088B88}|Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd.csproj|solutionrelative:prowess_crm_react_backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{FBE78D0D-A953-4A3E-9759-03DBCC088B88}|Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd.csproj|d:\\pooja\\harshalprowesscrm\\prowess_crm_react_backend\\prowess_crm_react_backend\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -42,11 +50,37 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 1,
+              "Title": "UsersModels.cs",
+              "DocumentMoniker": "D:\\Pooja\\HarshalProwessCRM\\Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd\\Models\\UsersModels.cs",
+              "RelativeDocumentMoniker": "Prowess_CRM_React_BackEnd\\Models\\UsersModels.cs",
+              "ToolTip": "D:\\Pooja\\HarshalProwessCRM\\Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd\\Models\\UsersModels.cs",
+              "RelativeToolTip": "Prowess_CRM_React_BackEnd\\Models\\UsersModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T12:13:09.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UsersController .cs",
+              "DocumentMoniker": "D:\\Pooja\\HarshalProwessCRM\\Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd\\Controllers\\UsersController .cs",
+              "RelativeDocumentMoniker": "Prowess_CRM_React_BackEnd\\Controllers\\UsersController .cs",
+              "ToolTip": "D:\\Pooja\\HarshalProwessCRM\\Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd\\Controllers\\UsersController .cs",
+              "RelativeToolTip": "Prowess_CRM_React_BackEnd\\Controllers\\UsersController .cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAADwv2gAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T12:11:35.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "AuthModels.cs",
               "DocumentMoniker": "D:\\Pooja\\HarshalProwessCRM\\Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd\\Models\\AuthModels.cs",
               "RelativeDocumentMoniker": "Prowess_CRM_React_BackEnd\\Models\\AuthModels.cs",
@@ -54,12 +88,11 @@
               "RelativeToolTip": "Prowess_CRM_React_BackEnd\\Models\\AuthModels.cs",
               "ViewState": "AgIAABsAAAAAAAAAAAA6wDQAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-14T05:20:56.574Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-14T05:20:56.574Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "appsettings.Development.json",
               "DocumentMoniker": "D:\\Pooja\\HarshalProwessCRM\\Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd\\appsettings.Development.json",
               "RelativeDocumentMoniker": "Prowess_CRM_React_BackEnd\\appsettings.Development.json",
@@ -67,12 +100,11 @@
               "RelativeToolTip": "Prowess_CRM_React_BackEnd\\appsettings.Development.json",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-12T06:50:42.176Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-12T06:50:42.176Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
               "Title": "appsettings.json",
               "DocumentMoniker": "D:\\Pooja\\HarshalProwessCRM\\Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd\\appsettings.json",
               "RelativeDocumentMoniker": "Prowess_CRM_React_BackEnd\\appsettings.json",
@@ -80,25 +112,24 @@
               "RelativeToolTip": "Prowess_CRM_React_BackEnd\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-12T06:33:15.105Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-12T06:33:15.105Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\Pooja\\HarshalProwessCRM\\Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd\\Program.cs",
               "RelativeDocumentMoniker": "Prowess_CRM_React_BackEnd\\Program.cs",
               "ToolTip": "D:\\Pooja\\HarshalProwessCRM\\Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd\\Program.cs",
               "RelativeToolTip": "Prowess_CRM_React_BackEnd\\Program.cs",
-              "ViewState": "AgIAAEsAAAAAAAAAAAAmwFsAAAADAAAAAAAAAA==",
+              "ViewState": "AgIAADkAAAAAAAAAAAAmwEwAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-12T05:23:35.105Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 9,
               "Title": "WeatherForecastController.cs",
               "DocumentMoniker": "D:\\Pooja\\HarshalProwessCRM\\Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd\\Controllers\\WeatherForecastController.cs",
               "RelativeDocumentMoniker": "Prowess_CRM_React_BackEnd\\Controllers\\WeatherForecastController.cs",
@@ -106,25 +137,24 @@
               "RelativeToolTip": "Prowess_CRM_React_BackEnd\\Controllers\\WeatherForecastController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-12T05:23:27.847Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-12T05:23:27.847Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "AuthService.cs",
               "DocumentMoniker": "D:\\Pooja\\HarshalProwessCRM\\Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd\\Services\\AuthService.cs",
               "RelativeDocumentMoniker": "Prowess_CRM_React_BackEnd\\Services\\AuthService.cs",
               "ToolTip": "D:\\Pooja\\HarshalProwessCRM\\Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd\\Services\\AuthService.cs",
               "RelativeToolTip": "Prowess_CRM_React_BackEnd\\Services\\AuthService.cs",
-              "ViewState": "AgIAADMAAAAAAAAAAAAowHwAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAUwH0AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-14T04:07:02.649Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "AuthController.cs",
               "DocumentMoniker": "D:\\Pooja\\HarshalProwessCRM\\Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd\\Controllers\\AuthController.cs",
               "RelativeDocumentMoniker": "Prowess_CRM_React_BackEnd\\Controllers\\AuthController.cs",
@@ -132,12 +162,11 @@
               "RelativeToolTip": "Prowess_CRM_React_BackEnd\\Controllers\\AuthController.cs",
               "ViewState": "AgIAAB4AAAAAAAAAAAAYwDEAAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-14T04:29:36.913Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-14T04:29:36.913Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 8,
               "Title": "launchSettings.json",
               "DocumentMoniker": "D:\\Pooja\\HarshalProwessCRM\\Prowess_CRM_React_BackEnd\\Prowess_CRM_React_BackEnd\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "Prowess_CRM_React_BackEnd\\Properties\\launchSettings.json",
@@ -145,8 +174,7 @@
               "RelativeToolTip": "Prowess_CRM_React_BackEnd\\Properties\\launchSettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-14T04:47:58.528Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-14T04:47:58.528Z"
             }
           ]
         }
